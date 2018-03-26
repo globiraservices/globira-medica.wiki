@@ -1,6 +1,6 @@
  Globira company provides qualified and professional Doctors, Nurses, Physiotherapists for home visits. We also provide Laboratory testing services, Senior citizen care, child care, Vaccination, Health checkup and more other health care services at your home. 
 We offer online as well as offline medical consultation in order to make healthcare services accessible anytime and anywhere at home. 
-Our vast network of medical professionals are always available at your services with a confidence to offer you trustworthy and home alike service so as to help you recover fast. Our services assure our patients longer stay at home, speedy recovery, cost effective treatment with a peace of mind.**Vaccination at home in Faridabad**
+Our vast network of medical professionals are always available at your services with a confidence to offer you trustworthy and home alike service so as to help you recover fast. Our services assure our patients longer stay at home, speedy recovery, cost effective treatment with a peace of mind.**[Vaccination at home in Faridabad](http://globiramedical.com/)**
 
 Globira company provides qualified and professional Doctors, Nurses, Physiotherapists, X-Ray, Laboratory testing services and more other health care services for home visits. We are also specialized in providing medical equipment in order to make medical services economical and accessible at your fingertips.
 
